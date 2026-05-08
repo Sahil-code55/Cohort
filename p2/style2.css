@@ -1,0 +1,124 @@
+@font-face {
+    font-family: 'heading';
+    src: url(./Montserrat-VariableFont_wght.ttf) ;
+}
+
+*{
+margin: 0;
+padding:0;
+box-sizing: border-box;
+}
+    
+html,
+body {
+width: 100%;
+height: 100%;
+background-color: white;
+}
+
+
+
+.container {
+width: 100%;
+height: 100%;
+display: flex;
+}
+nav{
+width: 100%;
+height: 100px;
+padding:50px 50px    ;
+position: absolute;
+display: flex;
+align-items: center;
+justify-content: space-between;
+top: 0;
+}
+
+.part1{
+width: 50%;
+height: 100%;
+background-color: #FBC50C;
+overflow : hidden;
+
+
+}
+.part2{
+width: 50%;
+height: 100%;
+background-color: #FBE8B5;
+}
+
+nav img{
+width: 200px;
+}
+nav i{
+font-size: 50px;    
+}
+
+.content{
+    margin-top: 250px;
+    padding-left: 80px;
+}
+.content h1{
+    font-size: 130px;
+    font-family:  'heading';
+  
+}
+.content h2{
+    letter-spacing: 4px;
+}
+.content p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.content .number-content div{
+    width: 50px;
+    height: 2.5px;
+    background-color: black;
+}
+
+.number-content{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+#number{
+    font-size: 30px;
+}
+
+.part2 img{
+    position : absolute;
+    width: 600px;
+    height: 600px;
+    right: 480px;
+    top : 170px
+}
+
+.part1 img{
+    margin-top: 26px;
+    margin-left: 60px;
+    color: grey;
+}
+
+.dots .dot{
+    height: 14px;
+    width: 14px;
+    background-color: black;
+    border-radius: 50%;
+    margin: 0 5px;
+    margin-bottom: 8px;
+}
+.dots #special{
+    background-color: #FBC50C;
+    height: 16px;
+    width: 16px;
+}
+
+.dots{
+    margin-top: 300px;
+    margin-left: 760px;
+}
